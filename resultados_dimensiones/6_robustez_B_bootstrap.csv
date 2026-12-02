@@ -1,0 +1,7 @@
+﻿,observado,observado,IC95 inf,IC95 inf,IC95 sup,IC95 sup,¿intervalos se solapan?
+corpus,M0,M4,M0,M4,M0,M4,
+indicador,,,,,,,
+% palabras funcionales,50.2475,48.0854,48.2196,45.9167,52.4722,50.2719,sí
+% turnos que empiezan con «bueno»,13.3333,14.5833,4.4444,6.25,24.4444,25.0521,sí
+muletillas por mil,1.8564,6.6274,0.0,2.1331,4.4824,12.1466,sí
+palabras por turno,35.9111,28.2917,30.2883,23.8745,41.1339,32.9615,sí
