@@ -1,0 +1,57 @@
+﻿dimensión,indicador,estabilidad (mín/máx)
+Estilística,trigramas compartidos con ≥2 apariciones en ambos,1.0
+Estilística,bigramas compartidos con ≥2 apariciones en ambos,1.0
+Léxica,TTR,0.998
+Morfológica,% verbos 3ª sing.,0.9902
+Sintáctica,secuencia determinante + sustantivo (por 100),0.9901
+Léxica,hápax / tipos,0.9874
+Sintáctica,secuencia pronombre + verbo (por 100),0.9837
+Léxica,MATTR (ventana 100),0.9795
+Estilística,longitud media de palabra (letras),0.9732
+Sintáctica,% oraciones sin verbo conjugado,0.9703
+Léxica,% palabras funcionales,0.9611
+Morfológica,% modo indicativo,0.9401
+Léxica,Guiraud (V/√N),0.9186
+Morfológica,% verbos 1ª plur.,0.9119
+Pragmática,% turnos que empiezan con «bueno»,0.911
+Morfológica,adjetivos por 100,0.9057
+Morfológica,verbos por 100 (VERB+AUX),0.8961
+Sintáctica,secuencia sustantivo + adjetivo (por 100),0.871
+Pragmática,marcadores discursivos por mil,0.8703
+Sintáctica,cláusulas subordinadas por 100 palabras,0.8488
+Sintáctica,% oraciones compuesta subordinada,0.8346
+Morfológica,% modo subjuntivo,0.8333
+Sintáctica,secuencia verbo + preposición (por 100),0.8253
+Semántica,campo «familia» por mil (respuestas),0.8093
+Sintáctica,profundidad media del árbol,0.7945
+Morfológica,adverbios por 100,0.7925
+Estilística,tokens por intervención (media),0.7883
+Morfológica,sustantivos por 100,0.7842
+Sintáctica,secuencia adverbio + verbo (por 100),0.7837
+Estilística,tokens por intervención (mediana),0.75
+Morfológica,% verbos 3ª plur.,0.7235
+Semántica,"campo «lugares, ciudad y transporte» por mil (respuestas)",0.7048
+Sintáctica,longitud media de oración (palabras),0.6276
+Morfológica,pronombres sujeto por mil,0.5883
+Semántica,campo «generaciones y educación» por mil (respuestas),0.5803
+Sintáctica,% oraciones simple,0.5153
+Semántica,campo «memoria y paso del tiempo» por mil (respuestas),0.4988
+Morfológica,% verbos 1ª sing.,0.4938
+Pragmática,valoración por mil,0.4901
+Morfológica,diminutivos por mil,0.4766
+Morfológica,% verbos en presente,0.4656
+Sintáctica,% oraciones compuesta coordinada/yuxtapuesta,0.4462
+Pragmática,incertidumbre y atenuación por mil,0.4204
+Morfológica,% verbos en pasado,0.3973
+Estilística,repeticiones inmediatas por mil,0.3598
+Pragmática,opinión por mil,0.337
+Estilística,muletillas por mil palabras,0.2805
+Pragmática,"acuerdo, desacuerdo y recomendación por mil",0.2805
+Morfológica,% verbos en futuro,0.25
+Pragmática,certeza por mil,0.1921
+Semántica,campo «fiestas y costumbres» por mil (respuestas),0.1386
+Semántica,campo «trabajo y economía» por mil (respuestas),0.0696
+Semántica,campo «comunicación y tecnología» por mil (respuestas),0.0451
+Morfológica,% modo imperativo,0.0
+Semántica,campo «comida y mercado» por mil (respuestas),0.0
+Semántica,campo «salud y cuerpo» por mil (respuestas),0.0

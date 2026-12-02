@@ -1,0 +1,57 @@
+﻿dimensión,indicador,T1 (M0) escalado,T2 (M4) escalado,estabilidad (mín/máx)
+Léxica,% palabras funcionales,1.0,0.9611,0.9611
+Léxica,Guiraud (V/√N),1.0,0.9186,0.9186
+Léxica,MATTR (ventana 100),0.9795,1.0,0.9795
+Léxica,TTR,0.998,1.0,0.998
+Léxica,hápax / tipos,1.0,0.9874,0.9874
+Morfológica,% modo imperativo,0.0,1.0,0.0
+Morfológica,% modo indicativo,1.0,0.9401,0.9401
+Morfológica,% modo subjuntivo,0.8333,1.0,0.8333
+Morfológica,% verbos 1ª plur.,1.0,0.9119,0.9119
+Morfológica,% verbos 1ª sing.,0.4938,1.0,0.4938
+Morfológica,% verbos 3ª plur.,1.0,0.7235,0.7235
+Morfológica,% verbos 3ª sing.,1.0,0.9902,0.9902
+Morfológica,% verbos en futuro,1.0,0.25,0.25
+Morfológica,% verbos en pasado,1.0,0.3973,0.3973
+Morfológica,% verbos en presente,0.4656,1.0,0.4656
+Morfológica,adjetivos por 100,0.9057,1.0,0.9057
+Morfológica,adverbios por 100,0.7925,1.0,0.7925
+Morfológica,diminutivos por mil,1.0,0.4766,0.4766
+Morfológica,pronombres sujeto por mil,0.5883,1.0,0.5883
+Morfológica,sustantivos por 100,1.0,0.7842,0.7842
+Morfológica,verbos por 100 (VERB+AUX),0.8961,1.0,0.8961
+Sintáctica,% oraciones compuesta coordinada/yuxtapuesta,0.4462,1.0,0.4462
+Sintáctica,% oraciones compuesta subordinada,1.0,0.8346,0.8346
+Sintáctica,% oraciones simple,0.5153,1.0,0.5153
+Sintáctica,% oraciones sin verbo conjugado,1.0,0.9703,0.9703
+Sintáctica,cláusulas subordinadas por 100 palabras,0.8488,1.0,0.8488
+Sintáctica,longitud media de oración (palabras),1.0,0.6276,0.6276
+Sintáctica,profundidad media del árbol,1.0,0.7945,0.7945
+Sintáctica,secuencia adverbio + verbo (por 100),0.7837,1.0,0.7837
+Sintáctica,secuencia determinante + sustantivo (por 100),0.9901,1.0,0.9901
+Sintáctica,secuencia pronombre + verbo (por 100),1.0,0.9837,0.9837
+Sintáctica,secuencia sustantivo + adjetivo (por 100),1.0,0.871,0.871
+Sintáctica,secuencia verbo + preposición (por 100),1.0,0.8253,0.8253
+Semántica,campo «comida y mercado» por mil (respuestas),1.0,0.0,0.0
+Semántica,campo «comunicación y tecnología» por mil (respuestas),0.0451,1.0,0.0451
+Semántica,campo «familia» por mil (respuestas),0.8093,1.0,0.8093
+Semántica,campo «fiestas y costumbres» por mil (respuestas),1.0,0.1386,0.1386
+Semántica,campo «generaciones y educación» por mil (respuestas),0.5803,1.0,0.5803
+Semántica,"campo «lugares, ciudad y transporte» por mil (respuestas)",1.0,0.7048,0.7048
+Semántica,campo «memoria y paso del tiempo» por mil (respuestas),0.4988,1.0,0.4988
+Semántica,campo «salud y cuerpo» por mil (respuestas),0.0,1.0,0.0
+Semántica,campo «trabajo y economía» por mil (respuestas),1.0,0.0696,0.0696
+Pragmática,% turnos que empiezan con «bueno»,0.911,1.0,0.911
+Pragmática,"acuerdo, desacuerdo y recomendación por mil",0.2805,1.0,0.2805
+Pragmática,certeza por mil,0.1921,1.0,0.1921
+Pragmática,incertidumbre y atenuación por mil,0.4204,1.0,0.4204
+Pragmática,marcadores discursivos por mil,0.8703,1.0,0.8703
+Pragmática,opinión por mil,0.337,1.0,0.337
+Pragmática,valoración por mil,0.4901,1.0,0.4901
+Estilística,bigramas compartidos con ≥2 apariciones en ambos,1.0,1.0,1.0
+Estilística,longitud media de palabra (letras),0.9732,1.0,0.9732
+Estilística,muletillas por mil palabras,0.2805,1.0,0.2805
+Estilística,repeticiones inmediatas por mil,0.3598,1.0,0.3598
+Estilística,tokens por intervención (media),1.0,0.7883,0.7883
+Estilística,tokens por intervención (mediana),1.0,0.75,0.75
+Estilística,trigramas compartidos con ≥2 apariciones en ambos,1.0,1.0,1.0
